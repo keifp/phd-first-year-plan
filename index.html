@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A first-year plan for a Ph.D. program – Tiffin sample</title>
+<meta name="description" content="How Keith Pace would approach the first year as Ph.D. Program Director: enrollment, persistence and dissertation progress.">
+<style>
+:root{color-scheme:light;--brand:#0b5a3c;--accent:#d4a62a;--bg:#f5f6f8;--panel:#fff;--ink:#15171c;--mute:#525866;--line:#d5d8de;--bad:#b42318;--badbg:#fdecea;--ok:#1e6b3c;--okbg:#e4f3ea;--warn:#8a5a00;--warnbg:#fbf0d9}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif}
+a{color:var(--brand)}
+header{background:var(--brand);color:#fff;padding:clamp(22px,4vw,44px) max(5vw,16px)}
+header a{color:#fff}
+.in{max-width:1080px;margin:0 auto}
+.kicker{font-size:13px;letter-spacing:.06em;text-transform:uppercase;opacity:.9;margin:0 0 8px}
+h1{font-size:clamp(26px,3.4vw,36px);line-height:1.15;margin:0 0 10px}
+header p{max-width:70ch;margin:0 0 8px;font-size:17px}
+.sample{font-size:13px;opacity:.9}
+.bar{height:5px;background:var(--accent)}
+main{padding:24px max(5vw,16px) 40px}
+section.card{background:var(--panel);border:1px solid var(--line);padding:clamp(16px,3vw,28px);margin:0 auto 20px;max-width:1080px}
+h2{font-size:clamp(20px,2.4vw,26px);line-height:1.2;margin:0 0 6px}
+h3{font-size:17px;margin:14px 0 6px}
+p{margin:0 0 10px;max-width:72ch}
+.hint{color:var(--mute);font-size:15px}
+.step{display:inline-block;background:var(--accent);color:#111;font-weight:700;font-size:13px;padding:2px 8px;margin-bottom:8px}
+button{font:600 15px/1.2 inherit;padding:10px 14px;min-height:42px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--brand)}
+button.primary{background:var(--brand);color:#fff;border-color:var(--brand)}
+button[aria-pressed=true]{background:var(--brand);color:#fff;border-color:var(--brand)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.meter{height:12px;background:#e6e8ec;border:1px solid var(--line);margin:8px 0}
+.meter i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.count{font-weight:700}
+/* find */
+.doc{border:1px solid var(--line);background:#fbfbfc}
+.doc .dh{background:#e9ecf1;padding:8px 14px;font-size:14px;color:var(--mute);border-bottom:1px solid var(--line)}
+.blk{position:relative;padding:12px 56px 12px 14px;border-bottom:1px solid var(--line)}
+.blk:last-child{border-bottom:0}
+.blk.hit{background:var(--badbg)}
+.blk h4{margin:0 0 4px;font-size:15px}
+.blk .pin{position:absolute;top:10px;right:10px;width:38px;height:38px;min-height:38px;padding:0;border-radius:50%;border:2px solid var(--bad);color:var(--bad);background:#fff;font-weight:700}
+.blk.hit .pin{background:var(--bad);color:#fff}
+.blk.clean .pin{border-color:var(--ok);color:var(--ok)}
+.finds{list-style:none;padding:0;margin:12px 0 0}
+.finds li{border-left:4px solid var(--bad);background:#fff;padding:10px 12px;margin:0 0 8px;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.finds li.cl{border-left-color:var(--ok)}
+.finds b{display:block}
+.lbl{font-size:13px;color:var(--mute);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+/* quiz */
+.q{border:1px solid var(--line);padding:14px;margin:0 0 12px}
+.q .ctx{background:#f3f4f7;border-left:4px solid var(--accent);padding:10px 12px;margin:0 0 10px}
+.q .opts{display:grid;gap:8px}
+.q .opts button{text-align:left;font-weight:400}
+.q .opts button.good{background:var(--okbg);border-color:var(--ok);color:var(--ink)}
+.q .opts button.badc{background:var(--badbg);border-color:var(--bad);color:var(--ink)}
+.fb{margin-top:10px;padding:10px 12px;display:none}
+.fb.show{display:block}
+.fb.ok{background:var(--okbg);border-left:4px solid var(--ok)}
+.fb.no{background:var(--warnbg);border-left:4px solid var(--warn)}
+/* sort */
+.sort{display:grid;gap:8px}
+.si{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:10px;align-items:start;border:1px solid var(--line);padding:10px 12px}
+.si select{font:15px inherit;padding:8px;min-height:40px;width:100%}
+.si .why{grid-column:1/-1;display:none;font-size:15px}
+.si.done .why{display:block}
+.si.right{border-color:var(--ok);background:var(--okbg)}
+.si.wrong{border-color:var(--warn);background:var(--warnbg)}
+@media(max-width:640px){.si{grid-template-columns:1fr}}
+/* checklist */
+.cl label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.cl input{width:22px;height:22px;flex:none;margin-top:2px}
+.cl small{display:block;color:var(--mute)}
+/* rate */
+.rt{display:grid;gap:10px}
+.rr{border:1px solid var(--line);padding:12px}
+.rr .lv{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.rr .lv button{font-weight:400;font-size:14px}
+.prof{display:grid;gap:6px;margin-top:12px}
+.pb{display:grid;grid-template-columns:200px minmax(0,1fr) 40px;gap:8px;align-items:center;font-size:14px}
+.pb .t{height:14px;background:#e6e8ec}
+.pb .t i{display:block;height:100%;background:var(--brand)}
+@media(max-width:640px){.pb{grid-template-columns:1fr 40px}.pb .t{grid-column:1/-1;order:3}}
+/* table & toggle */
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#eef0f4}
+.tw{overflow-x:auto}
+.view{border:1px solid var(--line);padding:14px;background:#fbfbfc}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 7px}
+.tag.bad{background:var(--badbg);color:var(--bad)}.tag.ok{background:var(--okbg);color:var(--ok)}.tag.warn{background:var(--warnbg);color:var(--warn)}
+footer{max-width:1080px;margin:0 auto;padding:6px max(5vw,16px) 40px;color:var(--mute);font-size:15px}
+.sr{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<a class="sr" href="#main">Skip to content</a>
+<header><div class="in">
+<p class="kicker">Tiffin University · Ph.D. Program Director sample</p>
+<h1>Year one: grow it, keep them, get them finished</h1>
+<p>The posting names five objectives for the Ph.D. in Global Leadership and Change. This is a short, working version of how I would approach the first year: sorting the work, catching students who stall, and moving dissertations along on a predictable clock.</p>
+<p class="sample">Keith Pace, Dec. 10, 2026. A sample for the Ph.D. Program Director role. The students, numbers and cohort below are fictional.</p>
+</div></header>
+<div class="bar"></div>
+<main id="main"></main>
+<div id="live" class="sr" aria-live="polite"></div>
+<footer>Built from my work chairing doctoral dissertations in a fully online program: most students who don't finish don't fail, they stall, so the plan watches for stalls early and gives every stage a clear next step.<br><br>Keith Pace, D.M.E. · <a href="mailto:keithpace@me.com">keithpace@me.com</a> · <a href="https://keithpace.com">keithpace.com</a> · <a href="https://keifp.github.io/phd-first-year-plan/Keith-Pace-Resume.pdf">Résumé (PDF)</a></footer>
+<script type="application/json" id="cfg">{"sections": [{"type": "sort", "step": "1. Sort", "title": "Which objective does each first-year move serve?", "intro": "Eight things I would do in year one. Sort each one under the objective it mainly serves.", "cats": ["Enrollment", "Persistence", "Dissertation quality", "Visibility"], "items": [{"t": "Monthly virtual info session with a current student and a graduate, recorded for Admissions to reuse", "cat": "Enrollment", "why": "Prospects trust students more than brochures, and a recording keeps working after the live session."}, {"t": "Respond to every completed application within five business days", "cat": "Enrollment", "why": "Speed to decision is the cheapest conversion lever there is."}, {"t": "Week-3 check of every course roster for students who haven't posted", "cat": "Persistence", "why": "In 7-week terms, week 3 is late enough to see a pattern and early enough to recover."}, {"t": "Pair each first-year student with a second-year peer for the first residency", "cat": "Persistence", "why": "Belonging is a strong predictor of whether an adult doctoral student keeps going."}, {"t": "One dissertation handbook template with milestone checklists for every chapter", "cat": "Dissertation quality", "why": "Students and chairs work from the same bar, so reviews stop disagreeing about what 'done' means."}, {"t": "A 14-day turnaround standard for chair feedback, tracked each term", "cat": "Dissertation quality", "why": "Long silences are where dissertations stall."}, {"t": "Student research presented at a regional conference each spring", "cat": "Visibility", "why": "Builds the program's scholarly reputation and gives students a milestone between residencies."}, {"t": "Graduate spotlights published with Marketing after each commencement", "cat": "Visibility", "why": "Shows prospects what the degree leads to, in the graduates' own words."}], "after": "Most moves help more than one objective; the sort is about where each one pays off first."}, {"type": "quiz", "step": "2. Triage", "title": "Week 3 of the term: who do you contact first?", "intro": "Three fictional students from a cohort of 18. You have time for one call today.", "items": [{"ctx": "<b>Student A<\/b>: posted on time all term, asked in the discussion board how to narrow a topic.<br><b>Student B<\/b>: strong first year, no logins for 12 days, missed the week-2 assignment.<br><b>Student C<\/b>: submitted late twice, emailed that work travel ends next week.", "q": "Who gets today's call?", "options": [{"t": "Student A", "ok": false, "fb": "A is engaged and asking good questions. A reply in the discussion board and a topic worksheet will do."}, {"t": "Student B", "ok": true, "fb": "A sudden drop from a strong student usually means something happened outside school. A personal call in week 3 is the point where a leave, an extension or a lighter term can still save the year."}, {"t": "Student C", "ok": false, "fb": "C has already told you what's going on and when it ends. A short email confirming a plan for the late work is enough."}]}, {"ctx": "Student B tells you a parent is ill and they're thinking of quitting.", "q": "Best next step?", "options": [{"t": "Encourage them to push through the term", "ok": false, "fb": "Pushing a student through a crisis often ends in a failed term and a withdrawal anyway."}, {"t": "Lay out the options in writing: incomplete, a one-term pause, or a lighter load, and who to contact for each", "ok": true, "fb": "Clear choices keep the door open. A paused student often returns; a student who quits usually doesn't."}, {"t": "Process the withdrawal they asked about", "ok": false, "fb": "They said they're thinking about it. Give them real options first."}]}]}, {"type": "table", "step": "3. The clock", "title": "A predictable dissertation timeline", "head": ["Milestone", "Student does", "Chair returns feedback", "Program director checks"], "rows": [["Topic approval", "Problem, purpose, research question on one page", "Within 14 days", "Topic fits the program's leadership and change focus"], ["Chapter 1–3 proposal", "Full proposal on the handbook template", "Within 14 days per draft", "Committee formed; IRB timeline set"], ["IRB", "Application and instruments", "Chair signs off within 7 days", "Approval logged before data collection"], ["Chapters 4–5", "Findings and discussion", "Within 14 days per draft", "Drafts moving; flag any student silent 30+ days"], ["Defense", "Defense presentation and final manuscript", "Committee decision same week", "Intent to Graduate filed on time"]], "after": "The 14-day standard is the same one I hold myself to as a dissertation chair."}, {"type": "checklist", "step": "4. Measures", "title": "What I'd report at the end of year one", "items": [{"t": "Inquiries, applications and new starts, against last year"}, {"t": "Term-to-term persistence by cohort"}, {"t": "Median days for chair feedback"}, {"t": "Students past each milestone, and how many stalled 30+ days"}, {"t": "Program learning outcomes assessed and results shared with faculty"}, {"t": "Student conference presentations and publications"}], "done": "<b>A full year-one report<\/b> the President, Provost and Dean can read in five minutes."}]}</script>
+<script>
+const C=JSON.parse(document.getElementById('cfg').textContent);
+const M=document.querySelector('main');
+const live=document.getElementById('live');
+const say=t=>{live.textContent='';setTimeout(()=>live.textContent=t,30)};
+const el=(t,a={},h='')=>{const e=document.createElement(t);for(const k in a)e.setAttribute(k,a[k]);if(h)e.innerHTML=h;return e};
+const R={
+ html(s,sec){sec.appendChild(el('div',{},s.body))},
+ table(s,sec){const w=el('div',{class:'tw'});w.innerHTML='<table><thead><tr>'+s.head.map(h=>`<th scope="col">${h}</th>`).join('')+'</tr></thead><tbody>'+s.rows.map(r=>'<tr>'+r.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('')+'</tbody></table>';sec.appendChild(w);if(s.after)sec.appendChild(el('p',{class:'hint'},s.after))},
+ toggle(s,sec,si){const row=el('div',{class:'row',role:'group','aria-label':'Choose a view'});const v=el('div',{class:'view','aria-live':'polite'});
+  s.views.forEach((x,i)=>{const b=el('button',{'aria-pressed':i?'false':'true'},x.label);b.onclick=()=>{row.querySelectorAll('button').forEach(z=>z.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');v.innerHTML=x.html};row.appendChild(b)});
+  v.innerHTML=s.views[0].html;sec.append(row,v)},
+ find(s,sec){const n=s.blocks.filter(b=>b.issue).length;let f=0;
+  const top=el('p',{},`<span class="count">0</span> of ${n} problems found. <span class="hint">Tap the round button on any part you think needs work. Some parts are fine.</span>`);
+  const doc=el('div',{class:'doc'});doc.appendChild(el('div',{class:'dh'},s.docTitle));
+  const list=el('ul',{class:'finds','aria-live':'polite'});
+  s.blocks.forEach((b,i)=>{const d=el('div',{class:'blk'});d.innerHTML=(b.label?`<h4>${b.label}</h4>`:'')+`<div>${b.html}</div>`;
+   const p=el('button',{class:'pin','aria-label':'Check: '+(b.label||'item '+(i+1))},'?');
+   p.onclick=()=>{if(d.dataset.done)return;d.dataset.done=1;const li=el('li');
+    if(b.issue){d.classList.add('hit');p.textContent='!';f++;top.querySelector('.count').textContent=f;
+     li.innerHTML=`<b>${b.issue.title}</b><span class="lbl">Why it matters</span><p>${b.issue.why}</p><span class="lbl">Fix</span><p>${b.issue.fix}</p>`;
+     say('Problem found: '+b.issue.title+'. '+f+' of '+n);
+     if(f===n&&s.done){const z=el('li',{class:'cl'},`<b>All ${n} found.</b><p>${s.done}</p>`);setTimeout(()=>list.appendChild(z),50)}}
+    else{d.classList.add('clean');p.textContent='✓';li.className='cl';li.innerHTML=`<b>${b.label||'This part'}: fine as is</b><p>${b.ok||''}</p>`;say('This part is fine')}
+    list.prepend(li)};
+   d.appendChild(p);doc.appendChild(d)});
+  sec.append(top,doc,list)},
+ quiz(s,sec){let sc=0;const top=el('p',{},`<span class="count">0</span> of ${s.items.length} answered well`);sec.appendChild(top);
+  s.items.forEach((q,qi)=>{const box=el('div',{class:'q'});box.innerHTML=(q.ctx?`<div class="ctx">${q.ctx}</div>`:'')+`<p><b>${q.q}</b></p>`;
+   const o=el('div',{class:'opts'});const fb=el('div',{class:'fb','aria-live':'polite'});let got=false;
+   q.options.forEach(op=>{const b=el('button',{},op.t);b.onclick=()=>{o.querySelectorAll('button').forEach(z=>z.classList.remove('good','badc'));b.classList.add(op.ok?'good':'badc');
+     fb.className='fb show '+(op.ok?'ok':'no');fb.innerHTML=(op.ok?'<b>Yes.</b> ':'<b>Not quite.</b> ')+op.fb;
+     if(op.ok&&!got){got=true;sc++;top.querySelector('.count').textContent=sc}};o.appendChild(b)});
+   box.append(o,fb);sec.appendChild(box)})},
+ sort(s,sec){const w=el('div',{class:'sort'});s.items.forEach((it,i)=>{const d=el('div',{class:'si'});const id='s'+Math.random().toString(36).slice(2);
+   d.innerHTML=`<label for="${id}">${it.t}</label><select id="${id}"><option value="">Choose…</option>${s.cats.map(c=>`<option>${c}</option>`).join('')}</select><div class="why"></div>`;w.appendChild(d)});
+  const b=el('button',{class:'primary'},s.button||'Check my sort');const res=el('p',{'aria-live':'polite'});
+  b.onclick=()=>{let r=0;[...w.children].forEach((d,i)=>{const it=s.items[i];const v=d.querySelector('select').value;d.classList.remove('right','wrong');d.classList.add('done',v===it.cat?'right':'wrong');if(v===it.cat)r++;
+   d.querySelector('.why').innerHTML=(v===it.cat?'<span class="tag ok">Matches</span> ':`<span class="tag warn">I'd put this in ${it.cat}</span> `)+it.why});
+   res.innerHTML=`<b>${r} of ${s.items.length}</b> match my sort. ${s.after||''}`;say(r+' of '+s.items.length+' match')};
+  sec.append(w,el('div',{class:'row'}),res);sec.querySelector('.row').appendChild(b)},
+ checklist(s,sec){const m=el('div',{class:'meter',role:'progressbar','aria-valuemin':0,'aria-valuemax':s.items.length,'aria-valuenow':0,'aria-label':'Checklist progress'},'<i></i>');
+  const t=el('p',{},`<span class="count">0</span> of ${s.items.length} checked`);const c=el('div',{class:'cl'});
+  const up=()=>{const k=c.querySelectorAll('input:checked').length;t.querySelector('.count').textContent=k;m.firstChild.style.width=(100*k/s.items.length)+'%';m.setAttribute('aria-valuenow',k);if(k===s.items.length&&s.done)fin.innerHTML=s.done;else fin.innerHTML=''};
+  s.items.forEach(i=>{const l=el('label');l.innerHTML=`<input type="checkbox"><span>${i.t}${i.note?`<small>${i.note}</small>`:''}</span>`;l.querySelector('input').onchange=up;c.appendChild(l)});
+  const fin=el('p',{'aria-live':'polite'});sec.append(t,m,c,fin)},
+ rate(s,sec){const v={};const w=el('div',{class:'rt'});const prof=el('div',{class:'prof'});const nx=el('div',{'aria-live':'polite'});
+  const draw=()=>{prof.innerHTML='<h3>Profile</h3>'+s.dims.map(d=>{const x=v[d.name];return `<div class="pb"><span>${d.name}</span><span class="t"><i style="width:${x==null?0:100*x/(d.levels.length-1)}%"></i></span><span>${x==null?'–':x+'/'+(d.levels.length-1)}</span></div>`}).join('');
+   const done=s.dims.filter(d=>v[d.name]!=null);if(done.length<s.dims.length){nx.innerHTML=`<p class="hint">Rate all ${s.dims.length} to see next steps (${done.length} done).</p>`;return}
+   const low=[...s.dims].sort((a,b)=>v[a.name]-v[b.name]).slice(0,s.pick||2);nx.innerHTML=`<h3>${s.nextTitle||'Where to start'}</h3>`+low.map(d=>`<p><b>${d.name}:</b> ${d.next}</p>`).join('')+(s.after?`<p class="hint">${s.after}</p>`:'')};
+  s.dims.forEach(d=>{const r=el('div',{class:'rr',role:'group','aria-label':d.name});r.innerHTML=`<b>${d.name}</b><div class="hint">${d.q}</div>`;const lv=el('div',{class:'lv'});
+   d.levels.forEach((L,i)=>{const b=el('button',{'aria-pressed':'false'},`${i}: ${L}`);b.onclick=()=>{lv.querySelectorAll('button').forEach(z=>z.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');v[d.name]=i;draw()};lv.appendChild(b)});r.appendChild(lv);w.appendChild(r)});
+  sec.append(w,prof,nx);draw()}
+};
+C.sections.forEach((s,si)=>{const sec=el('section',{class:'card','aria-labelledby':'h'+si});
+ sec.innerHTML=(s.step?`<span class="step">${s.step}</span>`:'')+`<h2 id="h${si}">${s.title}</h2>`+(s.intro?`<p class="hint">${s.intro}</p>`:'');
+ M.appendChild(sec);R[s.type](s,sec,si)});
+</script>
+</body>
+</html>
